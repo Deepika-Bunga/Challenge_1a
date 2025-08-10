@@ -1,0 +1,316 @@
+<!-- <html>
+    <head>
+        <title>Game Loading</title>
+        <link rel="stylesheet" href="./game_loading.css" />
+    </head>
+    <body>
+        
+    </body>
+    <script src="./game_loading.js" ></script>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Neon Bars Marquee</title>
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #111;
+      overflow: hidden;
+      position: relative;
+    }
+
+    div {
+      border-radius: 4px;
+      margin-right: 8px;
+      display: inline-block;
+    }
+
+    marquee {
+      position: absolute;
+      /* transform: rotate(45deg); */
+    }
+
+
+
+
+    .body_for_game_loading{
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; */
+    /* background: #0d0d0d; */
+    /* background-color: #010007; */
+    /* background-color: #0F1536; */
+    /* font-family: "Chelsea Market", system-ui; */
+    /* font-family: "Love Ya Like A Sister", cursive; */
+    /* font-family: "Chelsea Market", system-ui; */
+    /* font-family: 'Comic Sans MS', 'Poppins', cursive, sans-serif; */
+    /* font-family: "Roboto", sans-serif; */
+    position: relative;
+    font-weight: bolder;
+    width: 100%;
+    height: 100svh;
+    display: block;
+}
+
+
+.hd{
+    width: 100%;
+    height: 100svh;
+    /* background-color: #FFFEFF;    */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    z-index: 100;
+}
+.hd1{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hd2{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* top: 36.5%; */
+    /* background-color: black; */
+    overflow: hidden;
+}
+.hd2 .h1{
+    position: relative;
+    font-size: 4rem;
+    color: #e4e4e4;
+    margin: 0px;
+    height: 4.5rem;
+    /* text-shadow: 4px 4px 2px #ffffff; */
+    text-shadow: 1px 3px 1px grey;
+    /* background-color: red; */
+    width: fit-content;
+    display: flex;
+    overflow: hidden;
+    /* height: fit-content; */
+}
+.h1 .hd11{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: -100%;
+    animation: myani1 .5s linear 1;
+}
+.h1 .hd12{
+    /* background-color: yellow; */
+    width: 100%;
+    height: 100%;
+    position: relative;
+    left: -100%;
+    animation: myani2 10s linear infinite;
+}
+@keyframes myani1 {
+    100%{
+        left: 100%;
+    }
+}
+@keyframes myani2 {
+    2.5%{
+        left: 0%;
+    }
+    100%{
+        left: 0%;
+    }
+}
+
+
+
+.hd2 .h2{
+    font-size: 2rem;
+    color: #FFFEFF;
+    text-shadow: 1px 3px 1px grey;
+    margin: 10px;
+    position: relative;
+    /* font-size: 4rem; */
+    /* color: #FFFEFF; */
+    /* margin: 0px; */
+    /* height: 4.5rem; */
+    text-shadow: 1px 3px 1px grey;
+    /* background-color: red; */
+    width: fit-content;
+    display: flex;
+    height: fit-content;
+    /* left: 50%; */
+    overflow: hidden;
+    /* background-color: blue; */
+}
+.h2 .hd21{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: -100%;
+    animation: myani1 .5s .3s linear 1;
+}
+.h2 .hd22{
+    /* background-color: yellow; */
+    width: 100%;
+    height: 100%;
+    position: relative;
+    left: -100%;
+    animation: myani2 10s .3s linear 1;
+}
+.hd2 .h3{
+    font-size: 4rem;
+    color: #FFFEFF;
+    margin: 0px;
+    height: 4.5rem;
+    text-shadow: 1px 3px 1px grey;
+    overflow: hidden;
+    position: relative;
+    width: fit-content;
+    display: flex;
+    height: fit-content;
+}
+.h3 .hd31{
+    background-color: white;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: -100%;
+    animation: myani1 .5s .6s linear 1;
+}
+.h3 .hd32{
+    /* background-color: yellow; */
+    width: 100%;
+    height: 100%;
+    position: relative;
+    left: -100%;
+    animation: myani2 10s .6s linear 1;
+}
+
+.underline-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.underline-line {
+  height: 4px;
+  width: 0;
+  /* background: linear-gradient(90deg, #ff00ff, #00ffff, #ff00ff); */
+  background-color: white;
+  border-radius: 10px;
+  animation: underlineGrow 1s ease-out forwards;
+  box-shadow: 0 0 5px #ff00ff, 0 0 10px #00ffff;
+}
+
+@keyframes underlineGrow {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 30%;
+  }
+}
+
+  </style>
+</head>
+<body>
+<div class="body_for_game_loading">
+    <div class="hd">
+        <div class="hd2">
+            <div class="h1">
+                <div class="hd12">WELCOME</div>
+                <div class="hd11"></div>
+            </div> 
+            <div class="h2">
+                <div class="hd22">TO OUR</div>
+                <div class="hd21"></div>
+            </div>
+            <div class="h3">
+                <div class="hd32">GAMES</div>
+                <div class="hd31"></div>
+            </div>
+        </div>
+       <div class="underline-container">
+  <div class="underline-line"></div>
+</div>
+<script>
+  let n = 300;
+  const colors = ['#9C0D6F', '#0A586B', '#AC5DAF', '#A30057', '#AB5EAF', '#4EB3B1'];
+
+  for (let i = 0; i < n; i++) {
+    let div = document.createElement("div");
+    div.className = bar${i};
+
+    // Random width and height (wider than tall to look like streaks)
+    let width = Math.floor(Math.random() * 100) + 20;   // 20 to 119px
+    let height = Math.floor(Math.random() * 10) + 5;    // 5 to 14px
+
+    let randomColor = colors[Math.floor(Math.random() * colors.length)];
+
+    // Set dimensions and background color
+    div.style.width = ${width}px;
+    div.style.height = ${height}px;
+    div.style.backgroundColor = randomColor;
+
+    // Random glow vs dim effect
+    let isGlowing = Math.random() > 0.5;
+
+    if (isGlowing) {
+      div.style.opacity = "1";
+      div.style.boxShadow = `
+        0 0 12px ${randomColor},
+        0 0 24px ${randomColor},
+        0 0 36px ${randomColor}
+      `;
+    } else {
+      div.style.opacity = (Math.random() * 0.3 + 0.2).toFixed(2); // 0.2 - 0.5
+      div.style.boxShadow = 0 0 4px ${randomColor};
+    }
+
+    // Create marquee
+    let marquee = document.createElement("marquee");
+
+    // Random direction: left or right
+    let directions = ['left', 'right'];
+    let randomDirection = directions[Math.floor(Math.random() * directions.length)];
+    marquee.setAttribute('direction', randomDirection);
+
+    // Random scroll speed and delay
+    let scrollAmount = Math.floor(Math.random() * 10) + 2;
+    marquee.setAttribute('scrollamount', ${scrollAmount});
+
+    let scrollDelay = Math.floor(Math.random() * 20) + 5;
+    marquee.setAttribute('scrolldelay', ${scrollDelay});
+
+    // Random position on screen
+    let left = Math.floor(Math.random() * window.innerWidth);
+    let top = Math.floor(Math.random() * window.innerHeight);
+    marquee.style.left = ${left}px;
+    marquee.style.top = ${top}px;
+    marquee.style.width = 200px;
+
+    // Add bar to marquee and marquee to body
+    marquee.appendChild(div);
+    document.body.appendChild(marquee);
+  }
+</script>
+
+</body>
+</html>
